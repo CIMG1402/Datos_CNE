@@ -2,7 +2,7 @@ name: Descargar Gasolinas CNE
 
 on:
   schedule:
-    - cron: '17 06 * * *'
+    - cron: '17 01 * * *'
       timezone: 'America/Mexico_City'
   workflow_dispatch:
 
